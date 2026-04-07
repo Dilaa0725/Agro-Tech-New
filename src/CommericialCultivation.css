@@ -1,0 +1,1057 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
+.commercial-cultivation-page {
+	background:
+		radial-gradient(circle at top left, rgba(235, 223, 108, 0.2), transparent 26%),
+		linear-gradient(180deg, #fbfaf4 0%, #f2f0e6 48%, #f6f4ed 100%);
+	color: #1f2417;
+	font-family: 'Manrope', sans-serif;
+	padding: 8px 0 96px;
+}
+
+.commercial-page-container {
+	width: calc(100% - 60px);
+	max-width: 1660px;
+	margin: 0 auto;
+}
+
+.commercial-hero-section {
+	padding: 24px 0 42px;
+}
+
+.commercial-hero-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.08fr) minmax(360px, 0.92fr);
+	align-items: center;
+	gap: 72px;
+	padding: 34px 18px 0;
+}
+
+.commercial-hero-copy {
+	max-width: 620px;
+}
+
+.commercial-hero-kicker,
+.commercial-phase-tag,
+.commercial-commodity-overlay span,
+.commercial-metric-heading,
+.commercial-cta-form label {
+	display: inline-flex;
+	align-items: center;
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+
+.commercial-hero-kicker {
+	color: #78852e;
+	margin-bottom: 22px;
+	}
+
+.commercial-hero-copy h1,
+.commercial-section-heading h2,
+.commercial-lifecycle-card h3,
+.commercial-cta-copy h2,
+.commercial-equipment-copy h3,
+.commercial-finance-heading h2 {
+	font-family: 'Sora', sans-serif;
+	letter-spacing: -0.05em;
+	margin: 0;
+}
+
+.commercial-hero-copy h1 {
+	font-size: clamp(3.2rem, 6vw, 5.35rem);
+	line-height: 0.92;
+	max-width: 520px;
+	color: #23281e;
+}
+
+.commercial-hero-copy h1 span {
+	display: block;
+	color: #64810d;
+	margin-top: 10px;
+}
+
+.commercial-hero-copy p {
+	margin: 26px 0 0;
+	max-width: 560px;
+	font-size: 1rem;
+	line-height: 1.82;
+	color: #5f6654;
+}
+
+.commercial-hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin-top: 34px;
+}
+
+.commercial-primary-button,
+.commercial-secondary-button,
+.commercial-phase-button,
+.commercial-equipment-footer a {
+	text-decoration: none;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.commercial-primary-button,
+.commercial-secondary-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	min-height: 54px;
+	padding: 0 24px;
+	border-radius: 999px;
+	font-size: 0.95rem;
+	font-weight: 800;
+	border: 1px solid transparent;
+}
+
+.commercial-primary-button {
+	background: #69840b;
+	box-shadow: 0 16px 34px rgba(96, 125, 12, 0.22);
+	color: #fffdf4;
+}
+
+.commercial-primary-button:hover,
+.commercial-primary-button:focus-visible,
+.commercial-equipment-footer a:hover,
+.commercial-equipment-footer a:focus-visible {
+	transform: translateY(-2px);
+	background: #577108;
+	color: #ffffff;
+}
+
+.commercial-secondary-button {
+	background: rgba(255, 255, 255, 0.88);
+	border-color: rgba(98, 108, 75, 0.2);
+	color: #303626;
+	box-shadow: 0 10px 30px rgba(120, 126, 102, 0.08);
+}
+
+.commercial-secondary-button:hover,
+.commercial-secondary-button:focus-visible {
+	transform: translateY(-2px);
+	border-color: rgba(93, 113, 29, 0.32);
+	color: #23281d;
+}
+
+.commercial-hero-visual {
+	display: flex;
+	justify-content: flex-end;
+}
+
+.commercial-hero-image-card {
+	position: relative;
+	width: min(100%, 560px);
+	border-radius: 24px;
+	overflow: visible;
+	padding-top: 20px;
+}
+
+.commercial-hero-image-card img {
+	width: 100%;
+	aspect-ratio: 1.08 / 0.86;
+	display: block;
+	object-fit: cover;
+	border-radius: 18px;
+	box-shadow: 0 26px 56px rgba(76, 92, 37, 0.18);
+}
+
+.commercial-benchmark-card {
+	position: absolute;
+	left: -12px;
+	bottom: -22px;
+	min-width: 170px;
+	padding: 16px 18px;
+	border-radius: 14px;
+	background: #f3df57;
+	box-shadow: 0 16px 28px rgba(124, 111, 0, 0.24);
+	color: #5d6116;
+}
+
+.commercial-benchmark-card span,
+.commercial-benchmark-card small {
+	display: block;
+	font-size: 0.72rem;
+	line-height: 1.4;
+}
+
+.commercial-benchmark-card strong {
+	display: inline-block;
+	margin: 4px 6px 0 0;
+	font-size: 2rem;
+	line-height: 1;
+	font-family: 'Sora', sans-serif;
+	color: #4f5908;
+}
+
+.commercial-benchmark-card small {
+	display: inline-block;
+	font-weight: 700;
+	color: #7b7d31;
+}
+
+.commercial-commodities-section {
+	padding: 50px 0 72px;
+	background: rgba(245, 243, 231, 0.88);
+	border-top: 1px solid rgba(124, 132, 89, 0.08);
+	border-bottom: 1px solid rgba(124, 132, 89, 0.08);
+}
+
+.commercial-section-heading {
+	margin-bottom: 28px;
+}
+
+.commercial-section-heading h2,
+.commercial-finance-heading h2,
+.commercial-cta-copy h2 {
+	font-size: clamp(2rem, 3vw, 3rem);
+	color: #202517;
+	line-height: 1;
+}
+
+.commercial-section-heading p,
+.commercial-finance-heading p,
+.commercial-cta-copy p,
+.commercial-lifecycle-sidebar p,
+.commercial-equipment-copy p {
+	margin: 10px 0 0;
+	max-width: 720px;
+	font-size: 0.96rem;
+	line-height: 1.75;
+	color: #7a806b;
+}
+
+.commercial-section-heading--compact {
+	margin-bottom: 22px;
+}
+
+.commercial-section-heading--center,
+.commercial-finance-heading {
+	text-align: center;
+}
+
+.commercial-section-heading--center p,
+.commercial-finance-heading p {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.commercial-commodities-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.45fr) repeat(2, minmax(220px, 0.72fr));
+	gap: 16px;
+	align-items: stretch;
+}
+
+.commercial-commodity-card {
+	position: relative;
+	min-height: 176px;
+	border-radius: 18px;
+	overflow: hidden;
+	box-shadow: 0 18px 36px rgba(62, 72, 39, 0.12);
+}
+
+.commercial-commodity-card.is-featured {
+	min-height: 270px;
+	grid-row: span 2;
+}
+
+.commercial-commodity-card img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.commercial-commodity-overlay {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	padding: 18px 18px 20px;
+	background: linear-gradient(180deg, rgba(10, 16, 8, 0.04) 0%, rgba(10, 16, 8, 0.82) 100%);
+	color: #fffdf3;
+}
+
+.commercial-commodity-overlay span {
+	align-self: flex-start;
+	padding: 6px 11px;
+	border-radius: 999px;
+	background: rgba(242, 229, 94, 0.92);
+	color: #546014;
+	margin-bottom: 12px;
+	letter-spacing: 0.14em;
+	font-size: 0.6rem;
+}
+
+.commercial-commodity-overlay h3 {
+	margin: 0;
+	font-size: 1.7rem;
+	font-family: 'Sora', sans-serif;
+	letter-spacing: -0.04em;
+}
+
+.commercial-commodity-overlay p {
+	margin: 8px 0 0;
+	font-size: 0.88rem;
+	line-height: 1.6;
+	max-width: 330px;
+	color: rgba(255, 252, 237, 0.84);
+}
+
+.commercial-lifecycle-section {
+	padding: 72px 0 28px;
+}
+
+.commercial-lifecycle-grid {
+	display: grid;
+	grid-template-columns: minmax(260px, 0.72fr) minmax(0, 1.28fr);
+	gap: 36px;
+	align-items: start;
+}
+
+.commercial-phase-list {
+	display: grid;
+	gap: 12px;
+}
+
+.commercial-phase-button {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	width: 100%;
+	padding: 16px 18px;
+	border: 1px solid rgba(119, 126, 95, 0.12);
+	border-radius: 16px;
+	background: #ebe8d9;
+	color: #515941;
+	font-size: 0.92rem;
+	font-weight: 800;
+	text-align: left;
+	cursor: pointer;
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.commercial-phase-button strong {
+	flex: 0 0 auto;
+	font-size: 1rem;
+	font-family: 'Sora', sans-serif;
+	color: #8f947b;
+}
+
+.commercial-phase-button span {
+	line-height: 1.4;
+}
+
+.commercial-phase-button.is-active {
+	background: #69840b;
+	color: #fffef6;
+	box-shadow: 0 16px 28px rgba(94, 119, 12, 0.24);
+	border-color: transparent;
+}
+
+.commercial-phase-button.is-active strong {
+	color: #eef4be;
+}
+
+.commercial-phase-button:hover,
+.commercial-phase-button:focus-visible {
+	transform: translateY(-1px);
+	outline: none;
+}
+
+.commercial-lifecycle-card {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(250px, 0.58fr);
+	gap: 26px;
+	padding: 34px;
+	border-radius: 26px;
+	background: #e8e5d5;
+	box-shadow: 0 20px 42px rgba(63, 72, 34, 0.08);
+	border: 1px solid rgba(118, 126, 88, 0.1);
+}
+
+.commercial-phase-tag {
+	color: #859038;
+	margin-bottom: 14px;
+}
+
+.commercial-lifecycle-card h3 {
+	font-size: clamp(2rem, 3vw, 2.7rem);
+	line-height: 1;
+	color: #2f3820;
+}
+
+.commercial-phase-copy p {
+	margin: 16px 0 0;
+	font-size: 0.96rem;
+	line-height: 1.82;
+	color: #646a55;
+}
+
+.commercial-phase-copy ul {
+	margin: 20px 0 0;
+	padding: 0;
+	list-style: none;
+	display: grid;
+	gap: 14px;
+}
+
+.commercial-phase-copy li {
+	position: relative;
+	padding-left: 24px;
+	color: #3f4730;
+	font-size: 0.92rem;
+	font-weight: 700;
+}
+
+.commercial-phase-copy li::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 8px;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: #728e10;
+	box-shadow: 0 0 0 4px rgba(114, 142, 16, 0.14);
+}
+
+.commercial-metric-card {
+	padding: 22px 20px;
+	border-radius: 18px;
+	background: rgba(255, 255, 250, 0.72);
+	border: 1px solid rgba(132, 139, 104, 0.1);
+	height: fit-content;
+}
+
+.commercial-metric-heading {
+	color: #6d724a;
+	margin-bottom: 18px;
+	letter-spacing: 0.14em;
+	font-size: 0.66rem;
+}
+
+.commercial-metric-list {
+	display: grid;
+	gap: 16px;
+}
+
+.commercial-metric-row {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+	margin-bottom: 7px;
+	font-size: 0.82rem;
+	color: #686d58;
+}
+
+.commercial-metric-row strong {
+	font-size: 0.86rem;
+	color: #2c3320;
+}
+
+.commercial-metric-bar {
+	height: 7px;
+	border-radius: 999px;
+	background: #d9d6c6;
+	overflow: hidden;
+}
+
+.commercial-metric-bar span {
+	display: block;
+	height: 100%;
+	border-radius: inherit;
+	background: linear-gradient(90deg, #6a860b 0%, #c7d85d 100%);
+}
+
+.commercial-finance-section {
+	padding: 70px 0 76px;
+}
+
+.commercial-finance-shell {
+	border-radius: 28px;
+	background: linear-gradient(180deg, #050606 0%, #0b0d0b 100%);
+	padding: 52px 28px 28px;
+	color: #f8f6ee;
+	box-shadow: 0 26px 56px rgba(14, 15, 12, 0.18);
+}
+
+.commercial-finance-heading h2,
+.commercial-finance-heading p {
+	color: #f8f6ee;
+}
+
+.commercial-finance-heading p {
+	color: rgba(248, 246, 238, 0.66);
+}
+
+.commercial-finance-grid {
+	display: grid;
+	grid-template-columns: minmax(280px, 0.34fr) minmax(0, 1fr);
+	gap: 22px;
+	margin-top: 34px;
+	align-items: start;
+}
+
+.commercial-finance-stat-column {
+	display: grid;
+	gap: 16px;
+}
+
+.commercial-finance-stat-card {
+	padding: 30px 28px;
+	border-radius: 18px;
+	background: #171918;
+	border: 1px solid rgba(255, 255, 255, 0.06);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+	min-height: 146px;
+}
+
+.commercial-finance-stat-card span {
+	display: block;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: #d2be4f;
+}
+
+.commercial-finance-stat-card strong {
+	display: block;
+	margin-top: 10px;
+	font-size: clamp(2rem, 3vw, 2.45rem);
+	line-height: 1.1;
+	font-family: 'Sora', sans-serif;
+}
+
+.commercial-finance-stat-card p {
+	margin: 10px 0 0;
+	color: rgba(248, 246, 238, 0.62);
+	font-size: 0.88rem;
+	line-height: 1.65;
+}
+
+.commercial-finance-stat-card--accent {
+	background: linear-gradient(180deg, #152302 0%, #1d3205 100%);
+}
+
+.commercial-finance-table-card {
+	background: #111312;
+	border: 1px solid rgba(255, 255, 255, 0.06);
+	padding: 22px 24px 18px;
+	border-radius: 22px;
+	overflow: hidden;
+}
+
+.commercial-finance-table-row,
+.commercial-finance-total-row {
+	display: grid;
+	grid-template-columns: minmax(220px, 1.8fr) repeat(3, minmax(130px, 0.85fr));
+	gap: 18px;
+	align-items: center;
+	padding: 16px 8px;
+	min-width: 0;
+}
+
+.commercial-finance-cell {
+	min-width: 0;
+}
+
+.commercial-finance-cell--stream {
+	font-weight: 700;
+	color: #fbf9ee;
+}
+
+.commercial-finance-cell--total {
+	text-align: right;
+}
+
+.commercial-finance-mobile-label {
+	display: none;
+}
+
+.commercial-finance-table-head {
+	padding-top: 0;
+	padding-bottom: 18px;
+	font-size: 0.72rem;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	color: #d0bc4a;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.commercial-finance-table-card .commercial-finance-table-row:not(.commercial-finance-table-head) {
+	border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+	font-size: 0.95rem;
+	color: rgba(248, 246, 238, 0.86);
+}
+
+.commercial-finance-table-card .commercial-finance-table-row strong,
+.commercial-finance-total-row strong {
+	color: #d6d64d;
+	font-size: 1rem;
+}
+
+.commercial-finance-total-row {
+	padding: 26px 8px 8px;
+	font-size: 1rem;
+	font-weight: 800;
+	color: #6aa114;
+	border-top: 1px solid rgba(214, 214, 77, 0.16);
+	margin-top: 4px;
+}
+
+.commercial-finance-total-row strong {
+	justify-self: end;
+	font-size: clamp(1.9rem, 3vw, 2.4rem);
+	font-family: 'Sora', sans-serif;
+	color: #e1d74d;
+}
+
+.commercial-equipment-section {
+	padding: 68px 0 88px;
+}
+
+.commercial-equipment-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+	margin-top: 30px;
+}
+
+.commercial-equipment-card {
+	padding: 18px 18px 14px;
+	border-radius: 20px;
+	background: #ede9d8;
+	border: 1px solid rgba(141, 147, 111, 0.14);
+	box-shadow: 0 10px 22px rgba(70, 76, 48, 0.05);
+}
+
+.commercial-equipment-image {
+	border-radius: 14px;
+	overflow: hidden;
+	background: #fbfaf5;
+	min-height: 168px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.commercial-equipment-image img {
+	width: 100%;
+	height: 168px;
+	object-fit: cover;
+	display: block;
+}
+
+.commercial-equipment-image.is-contain img {
+	object-fit: contain;
+	padding: 8px 14px;
+	background: #fbfaf5;
+}
+
+.commercial-equipment-copy {
+	padding: 16px 0 0;
+}
+
+.commercial-equipment-copy h3 {
+	font-size: 1.22rem;
+	line-height: 1.15;
+	color: #23291a;
+	margin: 0;
+}
+
+.commercial-equipment-copy p {
+	margin: 10px 0 0;
+	font-size: 0.83rem;
+	line-height: 1.55;
+	color: #71775f;
+	max-width: 92%;
+	min-height: 60px;
+}
+
+.commercial-equipment-divider {
+	height: 1px;
+	margin-top: 18px;
+	background: rgba(121, 127, 92, 0.22);
+}
+
+.commercial-equipment-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	margin-top: 14px;
+}
+
+.commercial-equipment-footer strong {
+	font-size: 0.95rem;
+	color: #70860f;
+	font-family: 'Sora', sans-serif;
+}
+
+.commercial-equipment-footer a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 30px;
+	padding: 0 15px;
+	border-radius: 999px;
+	background: #161816;
+	color: #fffef7;
+	font-size: 0.62rem;
+	font-weight: 800;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+.commercial-cta-section {
+	padding: 18px 0 42px;
+}
+
+.commercial-cta-card {
+	position: relative;
+	overflow: hidden;
+	width: min(100%, 1420px);
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 328px;
+	padding: 58px 42px 48px;
+	border-radius: 34px;
+	background:
+		repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0, rgba(255, 255, 255, 0.02) 6px, rgba(255, 255, 255, 0.005) 6px, rgba(255, 255, 255, 0.005) 18px),
+		linear-gradient(135deg, #648700 0%, #537400 100%);
+	box-shadow: 0 28px 60px rgba(72, 96, 10, 0.22);
+}
+
+.commercial-cta-card::before,
+.commercial-cta-card::after {
+	content: '';
+	position: absolute;
+	pointer-events: none;
+}
+
+.commercial-cta-card::before {
+	left: 50%;
+	bottom: -74px;
+	transform: translateX(-50%);
+	width: 390px;
+	height: 188px;
+	background:
+		linear-gradient(135deg, transparent 22%, rgba(38, 62, 4, 0.18) 22%, rgba(38, 62, 4, 0.18) 24%, transparent 24%),
+		linear-gradient(225deg, transparent 22%, rgba(38, 62, 4, 0.18) 22%, rgba(38, 62, 4, 0.18) 24%, transparent 24%);
+	background-size: 128px 128px;
+	background-position: center;
+	opacity: 0.34;
+}
+
+.commercial-cta-card::after {
+	inset: 0;
+	background: radial-gradient(circle at 50% 12%, rgba(198, 223, 87, 0.12), transparent 34%);
+	opacity: 0.9;
+}
+
+.commercial-cta-copy,
+.commercial-cta-actions {
+	position: relative;
+	z-index: 1;
+}
+
+.commercial-cta-copy h2 {
+	max-width: 640px;
+	color: #ffffff;
+	text-align: center;
+	font-size: clamp(2.45rem, 4vw, 4.1rem);
+	line-height: 0.95;
+}
+
+.commercial-cta-copy p {
+	max-width: 640px;
+	margin: 18px auto 0;
+	text-align: center;
+	font-size: 1rem;
+	line-height: 1.55;
+	color: rgba(239, 245, 214, 0.82);
+}
+
+.commercial-cta-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 14px;
+	align-items: center;
+	margin-top: 34px;
+}
+
+.commercial-primary-button--cta,
+.commercial-secondary-button--cta {
+	min-width: 184px;
+	min-height: 52px;
+	padding: 0 28px;
+	font-size: 0.92rem;
+	font-weight: 800;
+}
+
+.commercial-primary-button--cta {
+	box-shadow: none;
+	background: #f2df58;
+	color: #4d5d08;
+}
+
+.commercial-primary-button--cta:hover,
+.commercial-primary-button--cta:focus-visible {
+	background: #e1ce46;
+	color: #465505;
+}
+
+.commercial-secondary-button--cta {
+	background: rgba(146, 171, 42, 0.45);
+	border-color: rgba(197, 220, 103, 0.08);
+	color: #f7f8ef;
+	box-shadow: none;
+}
+
+.commercial-secondary-button--cta:hover,
+.commercial-secondary-button--cta:focus-visible {
+	background: rgba(164, 189, 52, 0.54);
+	color: #ffffff;
+	border-color: rgba(210, 227, 124, 0.12);
+}
+
+@media (max-width: 1200px) {
+	.commercial-hero-grid,
+	.commercial-lifecycle-grid,
+	.commercial-cta-card,
+	.commercial-finance-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.commercial-finance-shell {
+		padding: 42px 22px 24px;
+	}
+
+	.commercial-hero-visual,
+	.commercial-finance-total-row strong {
+		justify-self: start;
+	}
+
+	.commercial-commodities-grid,
+	.commercial-equipment-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.commercial-commodity-card.is-featured {
+		grid-column: 1 / -1;
+		grid-row: auto;
+	}
+
+	.commercial-lifecycle-card {
+		grid-template-columns: 1fr;
+	}
+
+	.commercial-benchmark-card {
+		left: 18px;
+	}
+}
+
+@media (max-width: 767px) {
+	.commercial-cultivation-page {
+		padding-bottom: 72px;
+	}
+
+	.commercial-page-container {
+		width: calc(100% - 28px);
+	}
+
+	.commercial-hero-grid,
+	.commercial-finance-shell,
+	.commercial-cta-card {
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.commercial-hero-section {
+		padding-top: 10px;
+	}
+
+	.commercial-hero-grid {
+		gap: 32px;
+	}
+
+	.commercial-hero-copy h1 {
+		font-size: clamp(2.55rem, 14vw, 4rem);
+	}
+
+	.commercial-commodities-grid,
+	.commercial-equipment-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.commercial-equipment-copy p {
+		max-width: 100%;
+		min-height: 0;
+	}
+
+	.commercial-commodity-card,
+	.commercial-commodity-card.is-featured {
+		min-height: 220px;
+	}
+
+	.commercial-lifecycle-card,
+	.commercial-finance-table-card,
+	.commercial-cta-card {
+		padding: 22px;
+	}
+
+	.commercial-finance-section {
+		padding: 52px 0 60px;
+	}
+
+	.commercial-finance-shell {
+		border-radius: 22px;
+		padding: 30px 14px 16px;
+	}
+
+	.commercial-finance-heading h2 {
+		font-size: clamp(1.95rem, 8vw, 2.55rem);
+	}
+
+	.commercial-finance-heading p {
+		font-size: 0.92rem;
+	}
+
+	.commercial-finance-grid {
+		gap: 16px;
+		margin-top: 24px;
+	}
+
+	.commercial-finance-stat-column {
+		gap: 14px;
+	}
+
+	.commercial-finance-stat-card {
+		min-height: 0;
+		padding: 24px 20px;
+	}
+
+	.commercial-finance-stat-card strong {
+		font-size: clamp(1.85rem, 9vw, 2.3rem);
+	}
+
+	.commercial-finance-table-card {
+		padding: 0;
+		background: transparent;
+		border: 0;
+	}
+
+	.commercial-finance-table-head {
+		display: none;
+	}
+
+	.commercial-finance-table-row {
+		grid-template-columns: 1fr;
+		gap: 12px;
+		padding: 16px;
+		margin-bottom: 12px;
+		border: 1px solid rgba(255, 255, 255, 0.07);
+		border-radius: 18px;
+		background: #101211;
+	}
+
+	.commercial-finance-table-card .commercial-finance-table-row:not(.commercial-finance-table-head) {
+		border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+	}
+
+	.commercial-finance-cell {
+		display: flex;
+		justify-content: space-between;
+		gap: 14px;
+		align-items: flex-start;
+		font-size: 0.9rem;
+	}
+
+	.commercial-finance-cell--stream,
+	.commercial-finance-cell--total {
+		text-align: left;
+	}
+
+	.commercial-finance-mobile-label {
+		display: inline-block;
+		flex: 0 0 auto;
+		max-width: 44%;
+		color: rgba(244, 239, 197, 0.72);
+		font-size: 0.68rem;
+		font-weight: 800;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+	}
+
+	.commercial-finance-cell > span:last-child,
+	.commercial-finance-cell > strong {
+		text-align: right;
+	}
+
+	.commercial-finance-total-row {
+		grid-template-columns: 1fr;
+		gap: 8px;
+		padding: 18px 16px 6px;
+		margin-top: 0;
+		border-top: 0;
+		border-radius: 18px;
+		background: rgba(214, 214, 77, 0.06);
+	}
+
+	.commercial-finance-total-row strong {
+		justify-self: start;
+		font-size: clamp(1.7rem, 9vw, 2.2rem);
+	}
+
+	.commercial-cta-card {
+		min-height: 280px;
+		border-radius: 26px;
+		width: 100%;
+		padding-top: 42px;
+		padding-bottom: 34px;
+	}
+
+	.commercial-cta-copy h2 {
+		font-size: clamp(2rem, 9vw, 3rem);
+	}
+
+	.commercial-cta-copy p {
+		font-size: 0.94rem;
+	}
+
+	.commercial-benchmark-card {
+		position: static;
+		margin-top: 16px;
+	}
+
+	.commercial-hero-image-card {
+		padding-top: 0;
+	}
+
+	.commercial-cta-actions {
+		flex-direction: column;
+		align-items: stretch;
+		margin-top: 28px;
+	}
+
+	.commercial-primary-button,
+	.commercial-secondary-button,
+	.commercial-primary-button--cta,
+	.commercial-secondary-button--cta {
+		width: 100%;
+	}
+}
