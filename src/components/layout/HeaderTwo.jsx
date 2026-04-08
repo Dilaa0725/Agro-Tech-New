@@ -34,12 +34,18 @@ const navItems = [
         description: 'Commercial cultivation guides, business insights, and crop research.',
       },
       {
-    label: 'About Us',
-    to: '/about-us',
-    icon: 'fas fa-users',
-    description: 'Learn about our mission, agronomy team, and organic innovation approach.',
-    },
-    {
+        label: 'Legal Center',
+        to: '/privacy-policy',
+        icon: 'fas fa-scale-balanced',
+        description: 'Review our privacy policy, cookie policy, service terms, and compliance notes.',
+      },
+      {
+        label: 'About Us',
+        to: '/about-us',
+        icon: 'fas fa-users',
+        description: 'Learn about our mission, agronomy team, and organic innovation approach.',
+      },
+      {
         label: 'Contact Us',
         to: '/contact',
         icon: 'far fa-comments',
@@ -79,6 +85,7 @@ const searchPages = [
   { label: 'Marketing', to: '/marketing', icon: 'fas fa-chart-line', keywords: ['market', 'prices', 'intelligence'] },
   { label: 'Tools', to: '/tools', icon: 'fas fa-screwdriver-wrench', keywords: ['calculator', 'toolkit', 'utilities'] },
   { label: 'Category', to: '/category', icon: 'fas fa-layer-group', keywords: ['guides', 'topics', 'insights'] },
+  { label: 'Legal Center', to: '/privacy-policy', icon: 'fas fa-scale-balanced', keywords: ['privacy policy', 'terms of service', 'cookie policy', 'gdpr', 'legal'] },
   { label: 'About Us', to: '/about-us', icon: 'fas fa-users', keywords: ['about', 'company', 'team'] },
   { label: 'Agry-Tech', to: '/agry-tech', icon: 'fas fa-microchip', keywords: ['technology', 'agri tech', 'devices'] },
   { label: 'Contact Us', to: '/contact', icon: 'far fa-comments', keywords: ['contact', 'support', 'help'] },
@@ -227,9 +234,14 @@ const HeaderTwo = ({ showSearch = true }) => {
                               ))}
                             </div>
 
-                            <Link to="/contact" className="header-two-mega-cta" onClick={() => setDesktopDropdownOpen(null)}>
-                              Let&apos;s Talk <i className="far fa-arrow-right"></i>
-                            </Link>
+                            <div className="header-two-mega-actions">
+                              <Link to="/privacy-policy" className="header-two-mega-secondary-cta" onClick={() => setDesktopDropdownOpen(null)}>
+                                Legal Center <i className="far fa-arrow-right"></i>
+                              </Link>
+                              <Link to="/contact" className="header-two-mega-cta" onClick={() => setDesktopDropdownOpen(null)}>
+                                Let&apos;s Talk <i className="far fa-arrow-right"></i>
+                              </Link>
+                            </div>
                           </aside>
                         </div>
                       </div>

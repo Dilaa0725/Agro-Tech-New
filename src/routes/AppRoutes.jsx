@@ -13,6 +13,7 @@ import ContactUs from "../pages/ContactUs";
 import AgryTechPage from "../pages/Agry_Tech";
 import AboutUs from "../pages/AboutUs";
 import Category from "../pages/Category";
+import PrivacyPolicy from "../pages/PrivacyPolicy";
 
 export default function AppRoutes() {
   return (
@@ -28,6 +29,7 @@ export default function AppRoutes() {
       <Route path="/about-us" element={<AboutUs />} />
       <Route path="/agry-tech" element={<AgryTechPage />} />
       <Route path="/contact" element={<ContactUs />} />
+      <Route path="/privacy-policy" element={<PrivacyPolicy />} />
       <Route path="/news" element={<BlogPage />} />
       <Route path="/blog" element={<BlogPage />} />
       <Route path="/blog-details" element={<BlogDetailsPage />} />
